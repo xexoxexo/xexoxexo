@@ -24,7 +24,7 @@ Hey there! 👋 I'm a 22-year-old tech enthusiast & finance enthusiast who's all
 </span>
 
 - 🌱 **Learning:** Data Structures & Algorithms, Web Assembly, SCADA, Ethical Hacker
-- 💼 **Open for:** Collaborations in DevOps, Blockchain, QA Engineer, AWS Engineer, White Team, Blue Team, SOC. 
+- 💼 **Open for:** Collaborations in DevOps, AI/ML Solutios, Blockchain, QA Engineer, AWS Engineer, White Team, Blue Team, SOC. 
 - 💬 **Let's talk about:** System Design, Blockchain Technology, or the latest tech trends
 - 🎮 **Hobbies:** Gaming Addict, Watching Anime, Reading Sci-Fi Novels
 
