@@ -30,61 +30,61 @@ Hey there! 👋 I'm a 22-year-old tech enthusiast & finance enthusiast who's all
 
 ## <span style="font-size: 30px;">🛠️ Languages & Tools</span>
 
+<h3 align="center"></h3>
 <p align="center">
-
-<img src="https://img.shields.io/badge/Claude-ffffff?style=for-the-badge&logo=Claude&logoColor=61DAFB" alt="Claude" />
-<img src="https://img.shields.io/badge/OWASP-ffffff?style=for-the-badge&logo=OWASP&logoColor=61DAFB" alt="OWASP" />
-  
-<p align="center">
-
-
-<p align="center">
-
-  <img src="https://img.shields.io/badge/PortSwigger-ffffff?style=for-the-badge&logo=PortSwigger&logoColor=61DAFB" alt="PortSwigger" />
-  <img src="https://img.shields.io/badge/Metasploit-ffffff?style=for-the-badge&logo=Metasploit&logoColor=61DAFB" alt="Metasploit" />
-  <img src="https://img.shields.io/badge/Kubernetes-ffffff?style=for-the-badge&logo=Kubernetes&logoColor=61DAFB" alt="Kubernetes" />
-  
-<p align="center">
-
-  <img src="https://img.shields.io/badge/Postman-ffffff?style=for-the-badge&logo=Postman&logoColor=61DAFB" alt="Postman" />
-  <img src="https://img.shields.io/badge/Linux-ffffff?style=for-the-badge&logo=Linux&logoColor=61DAFB" alt="Linux" />
-  <img src="https://img.shields.io/badge/Ruby-ffffff?style=for-the-badge&logo=Ruby&logoColor=61DAFB" alt="Ruby" />
-  <img src="https://img.shields.io/badge/Supabase-ffffff?style=for-the-badge&logo=Supabase&logoColor=61DAFB" alt="Supabase" />
-
-<p align="center">
-
-  <img src="https://img.shields.io/badge/Shell-ffffff?style=for-the-badge&logo=shell&logoColor=61DAFB" alt="Shell" />
-  <img src="https://img.shields.io/badge/python-ffffff?style=for-the-badge&logo=python&logoColor=61DAFB" alt="Python" />
-  <img src="https://img.shields.io/badge/Kotlin-ffffff?style=for-the-badge&logo=kotlin&logoColor=61DAFB" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/AWS-ffffff?style=for-the-badge&logo=aws&logoColor=61DAFB" alt="AWS" />
-  <img src="https://img.shields.io/badge/Firebase-ffffff?style=for-the-badge&logo=firebase&logoColor=61DAFB" alt="Firebase" />
-<p align="center">
-  <img src="https://img.shields.io/badge/Github-ffffff?style=for-the-badge&logo=github&logoColor=61DAFB" alt="Github" />
-  <img src="https://img.shields.io/badge/Git-ffffff?style=for-the-badge&logo=git&logoColor=61DAFB" alt="Git" />
-  <img src="https://img.shields.io/badge/Rust-ffffff?style=for-the-badge&logo=rust&logoColor=61DAFB" alt="Rust" />
-  <img src="https://img.shields.io/badge/Docker-ffffff?style=for-the-badge&logo=docker&logoColor=61DAFB" alt="Docker" />
-  <img src="https://img.shields.io/badge/C-ffffff?style=for-the-badge&logo=c&logoColor=61DAFB" alt="C" />
-  <img src="https://img.shields.io/badge/C++-ffffff?style=for-the-badge&logo=c&logoColor=61DAFB" alt="C++" />
-  <img src="https://img.shields.io/badge/Vim-ffffff?style=for-the-badge&logo=vim&logoColor=61DAFB" alt="Vim" />
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Solidity-ffffff?style=for-the-badge&logo=solidity&logoColor=61DAFB" alt="Solidity" />
-  <img src="https://img.shields.io/badge/Go-ffffff?style=for-the-badge&logo=go&logoColor=61DAFB" alt="Go" />
-  <img src="https://img.shields.io/badge/Notion-ffffff?style=for-the-badge&logo=notion&logoColor=61DAFB" alt="Notion" />
-  <img src="https://img.shields.io/badge/Bun-ffffff?style=for-the-badge&logo=bun&logoColor=61DAFB" alt="Bun" />
-  <img src="https://img.shields.io/badge/Figma-ffffff?style=for-the-badge&logo=figma&logoColor=61DAFB" alt="Figma" />
-  <img src="https://img.shields.io/badge/Framer-ffffff?style=for-the-badge&logo=framer&logoColor=61DAFB" alt="Framer" />
-  <img src="https://img.shields.io/badge/Dart-ffffff?style=for-the-badge&logo=dart&logoColor=61DAFB" alt="Dart" />
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Next.js-ffffff?style=for-the-badge&logo=next.js&logoColor=61DAFB" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Laravel-ffffff?style=for-the-badge&logo=laravel&logoColor=61DAFB" alt="Laravel" />
-  <img src="https://img.shields.io/badge/React-ffffff?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/WebAssembly-ffffff?style=for-the-badge&logo=webassembly&logoColor=61DAFB" alt="WebAssembly" />
   <img src="https://img.shields.io/badge/TypeScript-ffffff?style=for-the-badge&logo=typescript&logoColor=61DAFB" alt="TypeScript" />
   <img src="https://img.shields.io/badge/JavaScript-ffffff?style=for-the-badge&logo=javascript&logoColor=61DAFB" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Python-ffffff?style=for-the-badge&logo=python&logoColor=61DAFB" alt="Python" />
+  <img src="https://img.shields.io/badge/Rust-ffffff?style=for-the-badge&logo=rust&logoColor=61DAFB" alt="Rust" />
+  <img src="https://img.shields.io/badge/Go-ffffff?style=for-the-badge&logo=go&logoColor=61DAFB" alt="Go" />
+  <img src="https://img.shields.io/badge/C-ffffff?style=for-the-badge&logo=c&logoColor=61DAFB" alt="C" />
+  <img src="https://img.shields.io/badge/C%2B%2B-ffffff?style=for-the-badge&logo=cplusplus&logoColor=61DAFB" alt="C++" />
+  <img src="https://img.shields.io/badge/Kotlin-ffffff?style=for-the-badge&logo=kotlin&logoColor=61DAFB" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Dart-ffffff?style=for-the-badge&logo=dart&logoColor=61DAFB" alt="Dart" />
+  <img src="https://img.shields.io/badge/Ruby-ffffff?style=for-the-badge&logo=ruby&logoColor=61DAFB" alt="Ruby" />
+  <img src="https://img.shields.io/badge/Solidity-ffffff?style=for-the-badge&logo=solidity&logoColor=61DAFB" alt="Solidity" />
+  <img src="https://img.shields.io/badge/WebAssembly-ffffff?style=for-the-badge&logo=webassembly&logoColor=61DAFB" alt="WebAssembly" />
+  <img src="https://img.shields.io/badge/Shell-ffffff?style=for-the-badge&logo=gnubash&logoColor=61DAFB" alt="Shell" />
 </p>
 
+<h3 align="center"></h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Next.js-ffffff?style=for-the-badge&logo=nextdotjs&logoColor=61DAFB" alt="Next.js" />
+  <img src="https://img.shields.io/badge/React-ffffff?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Laravel-ffffff?style=for-the-badge&logo=laravel&logoColor=61DAFB" alt="Laravel" />
+  <img src="https://img.shields.io/badge/.NET-ffffff?style=for-the-badge&logo=dotnet&logoColor=61DAFB" alt=".NET" />
+  <img src="https://img.shields.io/badge/Bun-ffffff?style=for-the-badge&logo=bun&logoColor=61DAFB" alt="Bun" />
+</p>
+
+<h3 align="center"></h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/AWS-ffffff?style=for-the-badge&logo=amazonaws&logoColor=61DAFB" alt="AWS" />
+  <img src="https://img.shields.io/badge/Docker-ffffff?style=for-the-badge&logo=docker&logoColor=61DAFB" alt="Docker" />
+  <img src="https://img.shields.io/badge/Kubernetes-ffffff?style=for-the-badge&logo=kubernetes&logoColor=61DAFB" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/Linux-ffffff?style=for-the-badge&logo=linux&logoColor=61DAFB" alt="Linux" />
+  <img src="https://img.shields.io/badge/Firebase-ffffff?style=for-the-badge&logo=firebase&logoColor=61DAFB" alt="Firebase" />
+  <img src="https://img.shields.io/badge/Supabase-ffffff?style=for-the-badge&logo=supabase&logoColor=61DAFB" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Git-ffffff?style=for-the-badge&logo=git&logoColor=61DAFB" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-ffffff?style=for-the-badge&logo=github&logoColor=61DAFB" alt="GitHub" />
+</p>
+
+<h3 align="center"></h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/OWASP-ffffff?style=for-the-badge&logo=owasp&logoColor=61DAFB" alt="OWASP" />
+  <img src="https://img.shields.io/badge/PortSwigger-ffffff?style=for-the-badge&logo=portswigger&logoColor=61DAFB" alt="PortSwigger" />
+  <img src="https://img.shields.io/badge/Metasploit-ffffff?style=for-the-badge&logo=metasploit&logoColor=61DAFB" alt="Metasploit" />
+  <img src="https://img.shields.io/badge/Wireshark-ffffff?style=for-the-badge&logo=Wireshark&logoColor=61DAFB" alt="Wireshark" />
+</p>
+
+<h3 align="center"></h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Claude-ffffff?style=for-the-badge&logo=claude&logoColor=61DAFB" alt="Claude" />
+  <img src="https://img.shields.io/badge/Postman-ffffff?style=for-the-badge&logo=postman&logoColor=61DAFB" alt="Postman" />
+  <img src="https://img.shields.io/badge/Vim-ffffff?style=for-the-badge&logo=vim&logoColor=61DAFB" alt="Vim" />
+  <img src="https://img.shields.io/badge/Figma-ffffff?style=for-the-badge&logo=figma&logoColor=61DAFB" alt="Figma" />
+  <img src="https://img.shields.io/badge/Framer-ffffff?style=for-the-badge&logo=framer&logoColor=61DAFB" alt="Framer" />
+  <img src="https://img.shields.io/badge/Notion-ffffff?style=for-the-badge&logo=notion&logoColor=61DAFB" alt="Notion" />
+</p>
 ## <span style="font-size: 30px;">🔥 Github Stats</span>
 
 <div align="center">
