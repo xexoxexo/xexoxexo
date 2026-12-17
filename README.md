@@ -122,13 +122,13 @@ Hey there! 👋 I'm a 22-year-old tech enthusiast & finance enthusiast who's all
         <i>"Aplikasi mobile cerdas untuk klasifikasi sampah menggunakan teknologi AI dan Machine Learning."</i>
       </td>
       <td width="50%" align="center">
-        <a href="https://github.com/xexoxexo/EcoCycle">
+        <a href="https://github.com/xexoxexo/AeroFasc.git">
           <img src="https://github-readme-stats.vercel.app/api/pin/?username=xexoxexo&repo=EcoCycle&theme=tokyonight&hide_border=true" alt="EcoCycle Capstone Project">
         </a>
         <br>
-        <img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExOHl1enBydWNmb3R5Y2Vuc3YxbnN0NWRxaXI2eWljNjZub3R0MHk2cyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/0lGOCxq1V8N7E1icuQ/giphy-downsized.gif" alt="Eco Animation" width="200" />
+        <img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExOHl1enBydWNmb3R5Y2Vuc3YxbnN0NWRxaXI2eWljNjZub3R0MHk2cyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/0lGOCxq1V8N7E1icuQ/giphy-downsized.gif" alt="AeroFasc" width="200" />
         <br>
-        <i>"Inovasi proyek capstone EcoCycle yang berfokus pada solusi keberlanjutan lingkungan."</i>
+        <i>"https://github.com/xexoxexo/AeroFasc.git"</i>
       </td>
     </tr>
   </table>
