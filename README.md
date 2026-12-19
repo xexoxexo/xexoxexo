@@ -91,17 +91,16 @@ Hey there! 👋 I'm a 22-year-old tech enthusiast & finance enthusiast who's all
   <table>
     <tr>
       <td width="50%" valign="top">
-        <img src="https://github-readme-stats.vercel.app/api?username=xexoxexo&show_icons=true&theme=tokyonight&hide_border=true" alt="xexoxexo GitHub Stats" width="100%"/>
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=xexoxexo&theme=tokyonight&hide_border=true" alt="xexoxexo GitHub Streak" width="100%" style="margin-top: 20px;" />
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xexoxexo&layout=compact&theme=tokyonight&hide_border=true" alt="xexoxexo Top Languages" width="100%" style="margin-top: 20px;" />
+        <img src="https://github-readme-stats.vercel.app/api?username=xexoxexo&show_icons=true&theme=tokyonight&hide_border=true" alt="xexoxexo GitHub Stats" width="100%" />
+        <br><br>
+        <img src="https://github-readme-streak-stats.herokuapp.com/?user=xexoxexo&theme=tokyonight&hide_border=true" alt="xexoxexo GitHub Streak" width="100%" />
+        <br><br>
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xexoxexo&layout=compact&theme=tokyonight&hide_border=true" alt="xexoxexo Top Languages" width="100%" />
       </td>
-      <td width="50%" valign="top">
-        <div align="right">
-          <img src="https://github.com/Xx-Ashutosh-xX/Xx-Ashutosh-xX/blob/master/assets/13626.gif" width="400">
-        </div>
-        <div align="right" style="margin-top: 20px;">
-          <img src="https://media.giphy.com/media/13GIgrGdslD9oQ/giphy.gif" width="400">
-        </div>
+      <td width="50%" valign="top" align="right">
+        <img src="https://raw.githubusercontent.com/Xx-Ashutosh-xX/Xx-Ashutosh-xX/master/assets/13626.gif" width="400" />
+        <br><br>
+        <img src="https://media.giphy.com/media/13GIgrGdslD9oQ/giphy.gif" width="400" />
       </td>
     </tr>
   </table>
