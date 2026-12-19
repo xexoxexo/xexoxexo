@@ -91,11 +91,14 @@ Hey there! 👋 I'm a 22-year-old tech enthusiast & finance enthusiast who's all
   <table>
     <tr>
       <td width="50%" valign="top">
-        <img src="https://github-readme-stats.vercel.app/api?username=xexoxexo&show_icons=true&theme=tokyonight&hide_border=true" alt="xexoxexo GitHub Stats" width="100%" />
+        <!-- Sudah ditambahkan include_all_commits=true agar menghitung semua commit sejak awal -->
+        <img src="https://github-readme-stats.vercel.app/api?username=xexoxexo&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="xexoxexo GitHub Stats" width="100%" />
         <br><br>
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=xexoxexo&theme=tokyonight&hide_border=true" alt="xexoxexo GitHub Streak" width="100%" />
+        <!-- Streak Stats otomatis menghitung sejak akun dibuat (mode=daily) -->
+        <img src="https://github-readme-streak-stats.herokuapp.com/?user=xexoxexo&theme=tokyonight&hide_border=true&mode=daily" alt="xexoxexo GitHub Streak" width="100%" />
         <br><br>
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xexoxexo&layout=compact&theme=tokyonight&hide_border=true" alt="xexoxexo Top Languages" width="100%" />
+        <!-- Top Languages: ditambahkan size_weight & count_weight agar lebih akurat membaca semua repo -->
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xexoxexo&layout=compact&theme=tokyonight&hide_border=true&size_weight=0.5&count_weight=0.5" alt="xexoxexo Top Languages" width="100%" />
       </td>
       <td width="50%" valign="top" align="right">
         <img src="https://raw.githubusercontent.com/Xx-Ashutosh-xX/Xx-Ashutosh-xX/master/assets/13626.gif" width="400" />
