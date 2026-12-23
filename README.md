@@ -174,12 +174,6 @@
 <a href="https://www.figma.com/" target="_blank" rel="noreferrer">
   <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40" />
 </a>
-<a href="https://www.capcut.com/" target="_blank" rel="noreferrer">
-  <img src="https://img.shields.io/badge/CapCut-000000?style=for-the-badge&logo=capcut&logoColor=white" alt="capcut" height="40" />
-</a>
-<a href="https://www.adobe.com/" target="_blank" rel="noreferrer">
-  <img src="https://img.shields.io/badge/Adobe-FF0000?style=for-the-badge&logo=adobe&logoColor=white" alt="adobe" height="40" />
-</a>
 <a href="https://www.canva.com/" target="_blank" rel="noreferrer">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/canva/canva-original.svg" alt="canva" width="40" height="40" />
 </a>
@@ -191,6 +185,11 @@
 </a>
 <a href="https://app.diagrams.net/" target="_blank" rel="noreferrer">
   <img src="https://cdn.simpleicons.org/diagramsdotnet/F08705" alt="drawio" width="40" height="40" />
+ <a href="https://www.capcut.com/" target="_blank" rel="noreferrer">
+  <img src="https://img.shields.io/badge/CapCut-000000?style=for-the-badge&logo=capcut&logoColor=white" alt="capcut" height="40" />
+</a>
+<a href="https://www.adobe.com/" target="_blank" rel="noreferrer">
+  <img src="https://img.shields.io/badge/Adobe-FF0000?style=for-the-badge&logo=adobe&logoColor=white" alt="adobe" height="40" />
 </a>
 <a href="https://www.microsoft.com/en-us/microsoft-365/word" target="_blank" rel="noreferrer">
   <img src="https://img.shields.io/badge/Word-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white" alt="word" height="40" />
