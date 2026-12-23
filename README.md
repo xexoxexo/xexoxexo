@@ -165,6 +165,9 @@
   <a href="https://www.rust-lang.org/" target="_blank" rel="noreferrer">
     <img src="https://cdn.simpleicons.org/rust/FFFFFF" alt="Rust" width="40" height="40" />
   </a>
+  <a href="https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redhat/redhat-original.svg" alt="Red Hat Enterprise Linux" width="40" height="40" />
+  </a>
 </p>
 
 
