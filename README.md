@@ -165,6 +165,42 @@
   <a href="https://www.rust-lang.org/" target="_blank" rel="noreferrer">
     <img src="https://cdn.simpleicons.org/rust/FFFFFF" alt="Rust" width="40" height="40" />
   </a>
+<a href="https://www.framer.com/" target="_blank" rel="noreferrer">
+  <img src="https://cdn.simpleicons.org/framer/0055FF" alt="framer" width="40" height="40" />
+</a>
+<a href="https://www.figma.com/" target="_blank" rel="noreferrer">
+  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40" />
+</a>
+<a href="https://www.capcut.com/" target="_blank" rel="noreferrer">
+  <img src="https://img.shields.io/badge/CapCut-000000?style=for-the-badge&logo=capcut&logoColor=white" alt="capcut" height="40" />
+</a>
+<a href="https://www.adobe.com/" target="_blank" rel="noreferrer">
+  <img src="https://img.shields.io/badge/Adobe-FF0000?style=for-the-badge&logo=adobe&logoColor=white" alt="adobe" height="40" />
+</a>
+<a href="https://www.canva.com/" target="_blank" rel="noreferrer">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/canva/canva-original.svg" alt="canva" width="40" height="40" />
+</a>
+<a href="https://www.notion.so/" target="_blank" rel="noreferrer">
+  <img src="https://cdn.simpleicons.org/notion/FFFFFF" alt="notion" width="40" height="40" />
+</a>
+<a href="https://webassembly.org/" target="_blank" rel="noreferrer">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/wasm/wasm-original.svg" alt="webassembly" width="40" height="40" />
+</a>
+<a href="https://app.diagrams.net/" target="_blank" rel="noreferrer">
+  <img src="https://cdn.simpleicons.org/diagramsdotnet/F08705" alt="drawio" width="40" height="40" />
+</a>
+<a href="https://www.microsoft.com/en-us/microsoft-365/word" target="_blank" rel="noreferrer">
+  <img src="https://img.shields.io/badge/Word-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white" alt="word" height="40" />
+</a>
+<a href="https://www.microsoft.com/en-us/microsoft-365/excel" target="_blank" rel="noreferrer">
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="excel" height="40" />
+</a>
+<a href="https://powerbi.microsoft.com/" target="_blank" rel="noreferrer">
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="powerbi" height="40" />
+</a>
+<a href="https://www.tableau.com/" target="_blank" rel="noreferrer">
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="tableau" height="40" />
+</a>
   <a href="https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redhat/redhat-original.svg" alt="Red Hat Enterprise Linux" width="40" height="40" />
   </a>
