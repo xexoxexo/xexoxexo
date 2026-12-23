@@ -204,6 +204,7 @@
 <a href="https://www.tableau.com/" target="_blank" rel="noreferrer">
   <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="tableau" height="40" />
 </a>
+ <img src="https://img.shields.io/badge/ScadaBR-1E3799?style=for-the-badge&logo=apachetomcat&logoColor=white" alt="ScadaBR" height="40" />
  <a href="https://www.tradingview.com/" target="_blank" rel="noreferrer">
   <img src="https://img.shields.io/badge/-131722?style=for-the-badge&logo=tradingview&logoColor=white" alt="TradingView" width="40" height="40" />
 </a>
@@ -213,7 +214,6 @@
   <a href="https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redhat/redhat-original.svg" alt="Red Hat Enterprise Linux" width="40" height="40" />
   </a>
-</p>
 
 <div align="center">
   <table>
