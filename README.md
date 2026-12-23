@@ -2,7 +2,7 @@
 <h3 align="center">A passionate DevOPS & DevSecOPS from Indonesia</h3>
 
 
-- 🔭 Right now, I’m really excited to participate in hackathons both local and international ones.
+- 🔭 Right now, I’m really excited to participate in hackathons both local and international ones, Jangan ragu untuk menghubungi saya terkait kemungkinan kerja sama☺️.
 
 - 🌱 I’m currently learning Web Assembly, SCADA, Peretas Etis.
 
