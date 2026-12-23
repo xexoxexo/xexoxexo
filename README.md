@@ -212,6 +212,21 @@
   </a>
 </p>
 
+<div align="center">
+  <table>
+    <tr>
+      <td width="100%" valign="top">
+        <img src="https://github-readme-stats.vercel.app/api?username=xexoxexo&show_icons=true&count_private=true&theme=default&hide_border=true" alt="xexoxexo GitHub Stats" width="100%" />
+        <br><br>
+        <img src="https://github-readme-streak-stats.herokuapp.com/?user=xexoxexo&theme=default&hide_border=true&mode=daily" alt="xexoxexo GitHub Streak" width="100%" />
+        <br><br>
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xexoxexo&layout=compact&theme=default&hide_border=true&size_weight=0.5&count_weight=0.5" alt="xexoxexo Top Languages" width="100%" />
+      </td>
+    </tr>
+  </table>
+</div>
+
+
 
 </div>
 
