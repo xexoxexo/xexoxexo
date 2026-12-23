@@ -21,9 +21,9 @@
 
 <h3 align="left">Languages and Tools:</h3>
 <p align="left">
-  <a href="https://aws.amazon.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" alt="aws" width="40" height="40" />
-  </a>
+ <a href="https://aws.amazon.com" target="_blank" rel="noreferrer">
+  <img src="https://img.icons8.com/color/48/amazon-web-services.png" alt="aws" width="40" height="40" />
+</a>
   <a href="https://babeljs.io/" target="_blank" rel="noreferrer">
     <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40" />
   </a>
@@ -57,6 +57,9 @@
   <a href="https://expressjs.com" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40" />
   </a>
+  <a href="https://www.postman.com" target="_blank" rel="noreferrer">
+  <img src="https://cdn.simpleicons.org/postman/FF6C37" alt="postman" width="40" height="40" />
+</a>
   <a href="https://firebase.google.com/" target="_blank" rel="noreferrer">
     <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40" />
   </a>
@@ -200,6 +203,9 @@
 </a>
 <a href="https://www.tableau.com/" target="_blank" rel="noreferrer">
   <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="tableau" height="40" />
+</a>
+  <a href="https://n8n.io" target="_blank" rel="noreferrer">
+  <img src="https://cdn.simpleicons.org/n8n/EA4B71" alt="n8n" width="40" height="40" />
 </a>
   <a href="https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redhat/redhat-original.svg" alt="Red Hat Enterprise Linux" width="40" height="40" />
