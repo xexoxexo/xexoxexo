@@ -4,7 +4,7 @@
 
 - 🔭 Right now, I’m really excited to participate in hackathons both local and international ones, Jangan ragu untuk menghubungi saya terkait kemungkinan kerja sama☺️.
 
-- 🌱 I’m currently learning Web Assembly, SCADA, Peretas Etis.
+- 🌱 I’m currently learning SCADA & Peretas Etis.
 
 - 💬 Ask me about **Blockchain, Ethereum, ZK, or Defi, Teknologi Blockchain, atau tren teknologi terkini.**
 
